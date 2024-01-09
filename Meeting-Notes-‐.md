@@ -83,3 +83,44 @@ In general, the scope of the SWG work will be to:
 -	seek to document a core OGC GeoDCAT and how profiles can be tested via OGC processes
 -	documentation of Best Practice
 -	
+
+
+Meeting notes: GeoDCATSWG 2023-Dec-14
++++++++++++
+Request from Gobe (Hobona) OGC for a code-sprint:
+- need a lead person from the SWG to attend the second half of 2024 a (virtual) code sprint event on metadata
+- potentially Byron will lead if we can get the timing close to the ISO TC211 meeting in Sydney
+- want to propose a face-to-face either side of the 11-15 Dec ISO meeting. This could be in the form of "regional" codesprints joining virtually as well. e.g., USA/Canada, NZ/Aus, Europe, etc
+~~~~~~~~~~~~~~~~
+- FOSS4G SotM Oceania is being held on Friday 12th November (https://osgeo-oceania.org/foss4g-sotm-oceania-conference/hobart-hub/)
+From Alex Leith - organiser of the Hobart FOSS4G Oceania event -"Hey OSGeo Oceania Folks
+I'm writing on behalf of a small team here in Hobart to flag our intention to hold next year's FOSS4G SotM Oceania Conference here in Tasmania, probably in November.
+We are talking to venues now, and will put a full proposal and budget together in due course, but wanted to be open about our early plans.
+If you'd like to be part of the committee to help organise the event, please let me know and I'll loop you in on our planning. You obviously don't need to be in Hobart to help out!
+I'm really looking forward to hosting everyone in my home town and I think we're going to have a lot of fun!
+Kind regards,
+Alex"
+~~~~~~~~~~~~~~~~
+- Danny Vandenbroucke (KU Leuven) proposing a March workshop in Delft to connect the catalogue based standards code sprint
+- Ivana Ivanova discussion about profiles for GNSS may be of interest
+Name of meadata contact from Denmark - "Jan Hjelmager from Denmark, who works for the Danish gov Agency for Data Supply requested the slides as a support for his proposed improvements in their gov strategy. BTW, he is the author of ISO 19115-1:2014.." from Ivana Ivanova
+- INSPIRE conference last week - GeoCat joined and they discussed catalogue and metadata issues. However there were no decisions made.
+~~~~~~~~~~~~~~~~
+Rob has been working on a big project to re-use artifacts - have been setting up various semantic annotations for GeoDCAT mappings
+Pyload being extended to handle ontologies/vocabs etc
+https://github.com/ogcincubator/bblocks-stac
+https://ogcincubator.github.io/iliad-apis-features/build/generateddocs/slate-build/hosted/iliad/api/features/coverage_information_model/
+> DSTL running a semantic workshop that may provide a focus on the GeoDCAT and the NATO community. Potentially a thread on GeoDCAT will be funded.
+============
+Next steps:
+Begin the conversation with the people involved and see if there are others that may want to join the code sprint.
+@Byron will begin the conversation by sharing our thoughts on how to proceed with the code sprint.
+============
+@Marie and Danny to have a meeting about the work she is undertaking around DCAT etc
+@Byron to upload the recordings to the OGC hub
+@Byron will leave the dates as is and a poll will be set to determine if the times need to be changed.
+11Jan->11Feb Margie is out
+11 & 25 Jan Danny is out
+@Rob has asked for examples of (Geo)DCAT to be made available to the OGC-incubator (?)
+=====Meeting ended 6:45pmAEDT(0745UTC)============
+
