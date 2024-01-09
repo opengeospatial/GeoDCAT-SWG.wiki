@@ -1,4 +1,4 @@
-OGC GeoDCAT SWG meeting held 20231102
+## OGC GeoDCAT SWG meeting held 20231102
 
 General discussion:
 @ Need to confirming the bi-weekly meetings for the rest of the year: Thursdays should be ok. Timing of the agenda is incorrect due to changes in Winter/Summer time >> This time seems to be ok
@@ -85,7 +85,8 @@ In general, the scope of the SWG work will be to:
 -	
 
 
-Meeting notes: GeoDCATSWG 2023-Dec-14
+## Meeting notes: GeoDCATSWG 2023-Dec-14
+
 +++++++++++
 Request from Gobe (Hobona) OGC for a code-sprint:
 - need a lead person from the SWG to attend the second half of 2024 a (virtual) code sprint event on metadata
