@@ -699,7 +699,9 @@ This will now be recorded.
 
 00:03 - 00:11
 Rob Atkinson
-I started building a register for testing and GOD catch, in the context of the the IGC API records.
+I started building a reg
+[OGC GeoDCAT SWG - Meeting Transcripts-2.docx](https://github.com/opengeospatial/GeoDCAT-SWG/files/15181937/OGC.GeoDCAT.SWG.-.Meeting.Transcripts-2.docx)
+ister for testing and GOD catch, in the context of the the IGC API records.
 
 
 00:13 - 00:25
@@ -3946,6 +3948,7 @@ We communicate with huge latterly, OK.
 Rob Atkinson
 I was pulled from the line.
 
+## GeoDCAT 25 April 2024
 
 
 
