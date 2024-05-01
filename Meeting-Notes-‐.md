@@ -9,7 +9,6 @@ DV – Those registered may not wish to particpate directly but they did want to
 Type of information that needs to be collected from different parts of the world so that this paper can be updated to reflect what changes could be made to the current version of DCAT to improve the geospatial aspect
 The collection of information for GeoDCAT-AP for a best practice document was started some time ago (2019) but it was decided at the time to make it a discussion paper in anticipation of becoming a OGC standard.
  
-
 What is described in the paper is now old. Taken from existing European projects at the time.
 The slide shows how the information was gathered in the paper.
 This is a good place to begin but it will need to be adapted.
@@ -699,9 +698,7 @@ This will now be recorded.
 
 00:03 - 00:11
 Rob Atkinson
-I started building a reg
-[OGC GeoDCAT SWG - Meeting Transcripts-2.docx](https://github.com/opengeospatial/GeoDCAT-SWG/files/15181937/OGC.GeoDCAT.SWG.-.Meeting.Transcripts-2.docx)
-ister for testing and GOD catch, in the context of the the IGC API records.
+I started building a register for testing and GOD catch, in the context of the the IGC API records.
 
 
 00:13 - 00:25
@@ -3950,10 +3947,6 @@ I was pulled from the line.
 
 ## GeoDCAT 25 April 2024
 
-
-
-
-
-
+[OGC GeoDCAT SWG - Meeting Transcripts-2.docx](https://github.com/opengeospatial/GeoDCAT-SWG/files/15181950/OGC.GeoDCAT.SWG.-.Meeting.Transcripts-2.docx)
 
 
