@@ -10,4 +10,7 @@ https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/workshops/2024/OGC_Metad
 Ideas may be submitted here or at
 https://github.com/opengeospatial/GeoDCAT-SWG/issues?q=is%3Aopen+is%3Aissue+label%3ACodesprint
 
+> **_NOTE:_** A pre-event webinar will be held on 24 October 2024 at 19:00 Australian Eastern Time  (08:00 UTC) to review proposals and use cases. Please attend, share your ideas and build teams to work on these during the Code Sprint. GoTo Meeting link - https://meet.goto.com/791037533
+
+
 Collaboration is encouraged!
