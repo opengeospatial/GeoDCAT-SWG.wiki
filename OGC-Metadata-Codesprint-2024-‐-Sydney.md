@@ -16,3 +16,13 @@ https://github.com/opengeospatial/GeoDCAT-SWG/issues?q=is%3Aopen+is%3Aissue+labe
 
 
 Collaboration is encouraged!
+
+
+## Pre-Event Webinar Documents
+
+Materials from the Pre-Event Webinar may be accessed through the links below -
+* Webinar Meeting Info - https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/SWG-Meetings/SWG24-10-24/OGC%20GeoDCAT%20SWG%20-%20Meeting%20Info.docx
+* Webinar Slides - https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/SWG-Meetings/SWG24-10-24/SWG-24-10.pptx
+* Webinar Chat - https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/SWG-Meetings/SWG24-10-24/OGC%20GeoDCAT%20SWG%20-%20Meeting%20Chat.docx
+* Webinar recording - https://portal.ogc.org/files/?artifact_id=109478
+* Raw transcripts (GoTo generated) - https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/SWG-Meetings/SWG24-10-24/OGC%20GeoDCAT%20SWG%20-%20Meeting%20Transcripts.docx
